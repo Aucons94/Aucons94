@@ -8,4 +8,4 @@
 
 📚 Ho terminato il corso semestrale di Full Stack Developer a marzo 2024 e il corso intensivo presso 42 Roma LUISS ad agosto 2024 con grande soddisfazione e impegno.
 
-💼 Attualmente lavoro come RPA Developer presso IWS Consulting, occupandomi anche di supporto IT, configurazione dispositivi, monitoraggio sistemi e risoluzione problemi. Ogni giorno metto in pratica le mie competenze e mi aggiorno costantemente per offrire soluzioni innovative ed efficienti.
+💼 Attualmente lavoro come RPA Developer e Software Developer presso IWS Consulting, occupandomi anche di supporto IT, configurazione dispositivi, monitoraggio sistemi e risoluzione problemi. Ogni giorno metto in pratica le mie competenze e mi aggiorno costantemente per offrire soluzioni innovative ed efficienti.
